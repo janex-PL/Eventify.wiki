@@ -1,5 +1,9 @@
 After examining current platforms and considering team input, we've identified essential non-functional requirements for our project. These standards ensure our platform is fast, secure, and user-friendly.
 
+_Functionalities marked with italics are considered optional and will be implemented only after completing all base goals_
+
+***
+
 - **Enhanced Response Time**: Not only should the system provide fast response times, but it should also be scalable to maintain performance during peak traffic and as the user base grows.
 
 - **Comprehensive Browser Support**: It should be ensured that the platform is regularly updated to remain compatible with new versions of browsers as they are released.
