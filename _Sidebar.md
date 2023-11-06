@@ -1,2 +1,2 @@
-## [Home](home)
-## [Functional Requirements](Functional-Requirements)
+### [Home](home)
+### [Functional Requirements](functional-requirements)
