@@ -1,4 +1,5 @@
 ### [Home](home)
 ### [Functional Requirements](functional-requirements)
 ### [Non Functional Requirements](non-functional-requirements)
+### [Actors](actors)
 ### [Entity Relationship Diagram](entity-relationship-diagram)
