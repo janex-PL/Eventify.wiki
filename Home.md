@@ -17,7 +17,7 @@ organizing cultural events and meetings for users from different target groups/i
 - Maintaining user contact with event organizers for upcoming and potential future events
 
 ***
-
+## Next steps
 If you want to explore business requirements and design details, start with the [Functional Requirements](wiki/functional-requirements) page.
 
 If you want to run the project, head to the [Getting Started](wiki/getting-started) page.
