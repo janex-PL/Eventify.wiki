@@ -1,4 +1,3 @@
-***
 **Table of Content**
 1. [User Accounts Module](#user-accounts-module)
 2. [Current Events Module](#current-events-module)
