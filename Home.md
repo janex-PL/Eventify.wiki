@@ -1,4 +1,3 @@
-***
 **Table of contents**
 1. [What is Eventify?](#what-is-eventify?)
 2. [What are the main goals of Eventify?](#what-are-the-main-goals-of-eventify?)
