@@ -4,3 +4,4 @@
 ### [Non Functional Requirements](non-functional-requirements)
 ### [Defined Actors](defined-actors)
 ### [Entity Relationship Diagram](entity-relationship-diagram)
+### [Endpoints](endpoints)
