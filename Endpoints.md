@@ -1,0 +1,24 @@
+- Users
+  - /users/register [POST]
+    - registers new user
+  - /users/login [POST]
+    - authenticates user using email and password
+    - returns JWT token
+
+- Event
+  - /events [GET]
+    - returns list of events
+    - use pagination
+    - use filtering (e.g. by location, by date)
+  - /events/{id} [GET]
+    - return event by id
+    - return 404 if not found
+  - /events [POST]
+    - create new event
+    - can only be created by event organizer / group administrator
+  - /events/{id} [DELETE]
+    - delete event
+    - can only be done by event organizer or platform administrator
+  - /events/{id} [PUT]
+    - update event
+    - can only be done by event organizer / group administrator
