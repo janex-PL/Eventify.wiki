@@ -1,4 +1,6 @@
 ### [Home](home)
+***
+### Design
 ### [Functional Requirements](functional-requirements)
 ### [Non Functional Requirements](non-functional-requirements)
 ### [Defined Actors](defined-actors)
